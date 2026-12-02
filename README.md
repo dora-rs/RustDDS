@@ -1,9 +1,20 @@
-# RustDDS
-[![Static Checks](https://github.com/Atostek/RustDDS/actions/workflows/static-checks.yml/badge.svg)](https://github.com/Atostek/RustDDS/actions/workflows/static-checks.yml)
-[![Tests on Ubuntu](https://github.com/Atostek/RustDDS/actions/workflows/tests.yml/badge.svg)](https://github.com/Atostek/RustDDS/actions/workflows/tests.yml)
-[![Tests on macOS](https://github.com/Atostek/RustDDS/actions/workflows/tests-macos.yml/badge.svg)](https://github.com/Atostek/RustDDS/actions/workflows/tests-macos.yml)
-[![Security audit](https://github.com/Atostek/RustDDS/actions/workflows/audit.yml/badge.svg)](https://github.com/Atostek/RustDDS/actions/workflows/audit.yml)
+# dora-rustdds
+[![Static Checks](https://github.com/dora-rs/RustDDS/actions/workflows/static-checks.yml/badge.svg)](https://github.com/dora-rs/RustDDS/actions/workflows/static-checks.yml)
+[![Tests on Ubuntu](https://github.com/dora-rs/RustDDS/actions/workflows/tests.yml/badge.svg)](https://github.com/dora-rs/RustDDS/actions/workflows/tests.yml)
+[![Tests on macOS](https://github.com/dora-rs/RustDDS/actions/workflows/tests-macos.yml/badge.svg)](https://github.com/dora-rs/RustDDS/actions/workflows/tests-macos.yml)
 
+**This is a fork of [RustDDS](https://github.com/Atostek/RustDDS) maintained by [dora-rs](https://github.com/dora-rs), published on crates.io as [`dora-rustdds`](https://crates.io/crates/dora-rustdds).** It carries fixes that [dora](https://github.com/dora-rs/dora)'s ROS 2 bridge needs before upstream releases them. Each of them is also proposed upstream, and this fork follows upstream's `master`. [NOTICE](NOTICE) lists the changes.
+
+The library keeps the name `rustdds`, so code written for RustDDS builds unchanged:
+
+```toml
+[dependencies]
+rustdds = { package = "dora-rustdds", version = "0.15.2" }
+```
+
+Report problems with this fork in [dora-rs/RustDDS](https://github.com/dora-rs/RustDDS/issues). The rest of this README is upstream's.
+
+---
 
 [RustDDS][rustdds-url] is a pure Rust implementation of [Data Distribution Service](https://www.omg.org/spec/DDS/). The latest [released version](https://crates.io/crates/rustdds) 
 is available on [crates.io](https://crates.io/) and API documentation on [docs.rs](https://docs.rs/rustdds/latest/rustdds/). The [GitHub repository](https://github.com/Atostek/RustDDS) tracks development.

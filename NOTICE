@@ -1,0 +1,17 @@
+dora-rustdds
+Copyright Atostek Oy and the RustDDS contributors.
+Modifications copyright the dora-rs contributors.
+
+This is a modified version of RustDDS (https://github.com/Atostek/RustDDS),
+licensed under the Apache License, Version 2.0 (see LICENSE.md).
+
+It is based on RustDDS master at commit 01bc03a1 (after the 0.15.1 release).
+The dora-rs contributors made these changes:
+
+- Report when the remote side of a match has matched too, and send SPDP
+  before SEDP (proposed upstream as Atostek/RustDDS#470).
+- Keep a departed Writer's samples readable by a Reliable DataReader
+  (Atostek/RustDDS#475).
+- Announce the USER_DATA QoS policy of local endpoints (Atostek/RustDDS#477).
+- Rename the package to dora-rustdds, keeping the library name `rustdds`,
+  and update the package metadata and README for the fork.
